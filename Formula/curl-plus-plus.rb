@@ -1,9 +1,9 @@
 class CurlPlusPlus < Formula
   desc "Read webpages in the terminal with curl and headless Chrome"
   homepage "https://github.com/Grateful-J/curl-plus-plus"
-  url "https://github.com/Grateful-J/curl-plus-plus/releases/download/v0.1.0/curl_plus_plus-0.1.0.tar.gz"
-  version "0.1.0"
-  sha256 "dd14727942674e52932529aa3c67d4a2eec983f85dffb729688fbccca379489b"
+  url "https://github.com/Grateful-J/curl-plus-plus/releases/download/v0.1.1/curl_plus_plus-0.1.1.tar.gz"
+  version "0.1.1"
+  sha256 "36cf7085592bbf8e3409f6c42f29ff5cec17cab94cfc4f3b2145815036ab80be"
   license "MIT"
 
   depends_on "python@3.14"
